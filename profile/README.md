@@ -6,19 +6,19 @@ I use this organization to publish public projects, technical experiments, and t
 
 ## Selected Projects
 
-### Nexus Unity
+### [Nexus Unity](https://github.com/ForkHorizon/NexusUnity)
 
 Open-source Unity Editor automation package for local AI tools and developer workflows. It exposes Unity scene, asset, code, log, test, inspection, and UI automation through local JSON-RPC and MCP-compatible workflows.
 
-### CI Scope
+### [CI Scope](https://github.com/ForkHorizon/CI-Scope)
 
 Local macOS dashboard for GitHub Actions repositories, self-hosted runners, local logs, Ollama, Unity/Nexus, and validation scripts.
 
-### HeadsetMicGuard
+### [HeadsetMicGuard](https://github.com/ForkHorizon/HeadsetMicGuard)
 
 Lightweight macOS menu bar app that keeps your preferred microphone selected, especially for AirPods workflows where output should stay on AirPods and input should return to the MacBook microphone.
 
-### Game Projects
+### [Game Projects](https://github.com/ForkHorizon/Games)
 
 Fork Horizon also publishes indie game work and public game showcases. Source code may stay private when a game is released as a playable product rather than an open-source project.
 
