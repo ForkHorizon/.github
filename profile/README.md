@@ -34,4 +34,4 @@ Fork Horizon also publishes indie game work and public game showcases. Source co
 
 - Website: https://forkhorizon.github.io
 - GitHub: https://github.com/ForkHorizon
-- Founder: Kiryl Shcherbo
+- Founder: Daliys
